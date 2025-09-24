@@ -1,10 +1,11 @@
 # 🏃나의 행운은 막지 못한다!
-**러닝이 대세! 나의 러닝을 남기지 않을래?🚩**   
 
-<img width="309" height="403" alt="image" src="https://github.com/user-attachments/assets/23a330fe-486b-41f1-abf1-a1e6c55949b3"/> 
+**러닝이 대세! 나의 러닝을 남기지 않을래?🚩**
+
+<img width="309" height="403" alt="image" src="https://github.com/user-attachments/assets/23a330fe-486b-41f1-abf1-a1e6c55949b3"/>
 
 ## 프로젝트 소개
-   
+
 **내가 달려본 코스를 후기처럼 간단하게!**
 
 ### 프로젝트 팀원
@@ -27,11 +28,10 @@
 | 디자인 & IDE        | ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=for-the-badge) ![VSCode](https://img.shields.io/badge/VSCode-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge)                                                                                                              |
 | 호스팅              | ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white&style=for-the-badge)                                                                                                                                                                                                                           |
 
-
-
 ## Wiki Map
-- [Home](./Home.md)
-- [Convention](./convention.md)
-- [프로젝트 폴더 구조](./directory_structure.md)
-- [회의록](./daily_scrum.md)
-- [회고](./retrospect.md)
+
+- [Home](https://github.com/FRONTENDBOOTCAMP-14th/Final-project-team7/wiki)
+- [Convention](https://github.com/FRONTENDBOOTCAMP-14th/Final-project-team7/wiki/convention)
+- [프로젝트 폴더 구조](https://github.com/FRONTENDBOOTCAMP-14th/Final-project-team7/wiki/directory_structure)
+- [Daily Scrum](https://github.com/FRONTENDBOOTCAMP-14th/Final-project-team7/wiki/daily_scrum)
+- [회고](https://github.com/FRONTENDBOOTCAMP-14th/Final-project-team7/wiki/daily_scrum)
