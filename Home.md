@@ -1,5 +1,7 @@
-# 🏃요즘엔 러닝이 대세! 트렌드를 따라가자
-**개인화 트렌드 + 러닝이 대세! 눈에 보이는 기록 아카이빙**
+# 🏃나의 행운을 길에 맡겨봐
+**러닝이 대세! 나의 러닝을 남기지 않을래?🚩**
 - 코스 별 기록 관리 가능
 - 카드 예시   
-![image.png](attachment:c78b9cd3-98ea-4e82-888d-502270e2fb60:image.png)
+<img width="309" height="403" alt="image" src="https://github.com/user-attachments/assets/23a330fe-486b-41f1-abf1-a1e6c55949b3"/>   
+   
+**내가 달려본 코스를 후기처럼 간단하게!**
