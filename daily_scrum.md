@@ -13,7 +13,6 @@
 - [x] 일정 계획 및 마일스톤 세우기
 - [x] GitHub repo 세팅
 - [x] 공용 Figma 세팅
-      </detail>
 
 ### 9/25 Thu Day2
 
@@ -48,5 +47,3 @@
 ### 10/27 Mon Day17
 
 ### 10/28 Tue Day18
-
-</detail>
