@@ -19,6 +19,9 @@
 - `main` : 배포용 브랜치
 - `dev` : 개발용 병합 브랜치
 - `feature/기능/개발자 성` : 개별 작업 브랜치
+- PR 승인을 받아 `develop`에 merge 완료한 브랜치는 삭제
+  ⇒ 추가 작업 필요시, 브랜치 재생성
+
 
 ### Pull Request
 - PR header / message : 커밋 메시지와 동일하게 작성
@@ -50,6 +53,9 @@
 
 resolves #
 ```
+
+### Project
+- Backlog, Issue 제목 → Commit 헤더와 동일하게 사용
 
 ## Styling
 TailwindCSS → 작성 순서 및 단위
