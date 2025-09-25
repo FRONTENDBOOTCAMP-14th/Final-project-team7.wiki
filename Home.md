@@ -16,6 +16,11 @@
 | [HanUL072](https://github.com/hanul072) | [yoonseo23](https://github.com/yoonseo23) | [Stylechoi](https://github.com/stylechoi) | [HeoSion](https://github.com/heosion) |
 | INTP         | ENTJ         | ENTJ         | INFP         |
 
+### 🍀 Lucky 7
+- 조금이라도 모르는 게 있다면 혼자 참지 말고 편하게 물어보기😎
+- 기깔나게 모든 과정 속에서 경험을 통해 즐기기🤩
+- 몸 상태 잘 보면서 건강 잘 챙기기💊
+
 ### 🛠️ 기술 스택
 
 | 분류                | 기술                                                                                                                                                                                                                                                                                                                            |
