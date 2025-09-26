@@ -10,6 +10,7 @@
 │   └── extensions.json
 ├── 📁 node_modules
 ├── 📁 public
+│   ├── 📁 dev_profiles
 │   └── icon.svg
 ├── 📁 src
 │   ├─ 📁 app
