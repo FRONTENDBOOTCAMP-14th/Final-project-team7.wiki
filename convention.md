@@ -60,7 +60,7 @@ resolves #
 ## Styling
 TailwindCSS → 작성 순서 및 단위
 
-- 작성 순서
+### 작성 순서 및 단위
   1. 레이아웃 관련 속성
     `display`, `flex-*`, `grid-*`, `position`, `z-index`, `float`, etc.
       
@@ -77,6 +77,10 @@ TailwindCSS → 작성 순서 및 단위
     `cursor`, `transition`, `transform`, `animation`, `opacity`, `visibility`, `pointer-events`, etc.
         
 - 단위 : (필요 시) `rem` 사용
+
+### Responsive UI - Breakpoint
+- Mobile : (min) 320px(`sm`)
+- Desktop : (min) 768px(`md`) (Max) 1280px(`xl`)
 
 ## React & TypeScript
 ### Naming pattern
