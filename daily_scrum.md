@@ -58,6 +58,30 @@
 <details>
   <summary>9/26 Fri Day3</summary>
   
+  1. **Conventions**
+     - 상태 관리 방식
+         - Client → Context API
+         - Server → Next.js Fetch
+     - Breakpoints
+         - mobile : (min) 320px
+         - desktop : (min) 768px (Max) 1280px
+     - Tone & Manner : Healthy & Clean
+         - point color : 푸른 계열
+         - font : Pretendard(길형진)
+  2. **Documentation**
+     - README, wiki 수정 → PL이 develop, master 브랜치에서 일괄 진행
+     - README/wiki profile → 노션 프로필 생성
+     - 기대효과 및 목표 수치
+     - 사용자 베타테스트 → 피드백 수렴 후 개선사항 만족도 지표 사용 예정
+     - 기능 완성도
+     - Lighthouse 검사 점수
+     - 품질 체크리스트
+     - User Flow Chart → 기능 단위로 1~3단계 표현 (data flow X)
+  3. **Sprint Schedule**
+     - 1차 스프린트 (9/29 ~ 10/9)(수업일수 4일) : MVP 구현
+     - 2차 스프린트 (10/10 ~ 10/15[16])(수업일수 4~5일) : 1차 기능 확장
+     - 3차 스프린트 (10/17 ~ 10/22)(수업일수 4~5일) : 2차 기능 확장 or User Test
+     - rest - 발표/시연 준비 및 기능 구현 마무리
 </details>
 
 ## Week 2 ~ 3
