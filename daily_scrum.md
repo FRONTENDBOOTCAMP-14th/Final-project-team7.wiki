@@ -89,6 +89,13 @@
 <details>
   <summary>9/29 Mon Day4</summary>
   
+  1. **Environmental Variables**
+     - `.env.local`, `.env.example` 작성 완료
+        → 각자 **예시 파일 복사** / **로컬 환경변수 파일 생성** 후 URL, key 삽입해 사용
+  2. **Deployment**
+     - Vercel로 최초 배포 완료(빌드 오류 X)
+  3. **File Structure**
+     - 각자 맡은 기능 부분 컴포넌트 추출 후 파일 구조 정리해보기 → 내일 파일 구조 논의 예정
 </details>
 
 <details>
