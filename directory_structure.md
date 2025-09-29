@@ -29,6 +29,8 @@
 │   ├─ 📁 lib
 │   ├─ 📁 types
 │   └─ 📁 constants
+├── .env.local
+├── .env.example
 ├── .editorconfig
 ├── .gitattributes
 ├── .gitignore
