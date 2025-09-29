@@ -1,4 +1,6 @@
-# 🏃나의 행운은 막지 못한다!
+# 🏃나의 행운은 막지 못한다!   
+**<로고>**   
+<img src="https://github.com/user-attachments/assets/2e6ef66d-eea1-40c8-83da-d78051befcaf" alt="러닝 로고" width="200" height="50">
 
 **러닝이 대세! 나의 러닝을 남기지 않을래?🚩**
 
