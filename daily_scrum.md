@@ -126,6 +126,14 @@
 <details>
   <summary>10/1 Wed Day6</summary>
   
+  1. **Supabase**
+     - supabase 의존성 설치 및 초기 구성
+       - 데이터베이스 타입 파일 생성
+       - 데이터베이스 타입 정의 설정
+     - 생성된 데이터베이스 타입에서 사용할 테이블 타입 추가
+       - `Tables`
+       - `TablesInsert`
+       - `TablesUpdate`
 </details>
 
 <details>
