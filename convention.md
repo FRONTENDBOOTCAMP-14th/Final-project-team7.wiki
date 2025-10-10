@@ -96,7 +96,8 @@ TailwindCSS → 작성 순서 및 단위
 - Props type : `interface`
 
 ### Module
-- named export 사용
+- 커스텀 훅 및 컴포넌트 함수 → default export
+- 그 외 정의된 함수 및 상수 → named export
 
 ## Directory Structure
 ### File Naming
