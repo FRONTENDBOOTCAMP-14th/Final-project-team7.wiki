@@ -2,9 +2,9 @@
 **<로고>**   
 <img src="https://github.com/user-attachments/assets/2e6ef66d-eea1-40c8-83da-d78051befcaf" alt="러닝 로고" width="200" height="50">
 
-**러닝이 대세! 나의 러닝을 남기지 않을래?🚩**
+**러닝이 대세! 나의 러닝을 남기지 않을래?🚩**   
+<img width="568" height="526" alt="image" src="https://github.com/user-attachments/assets/07a20aed-ba3d-4d0e-8e5c-d9942f52eeda" />
 
-<img width="309" height="403" alt="image" src="https://github.com/user-attachments/assets/23a330fe-486b-41f1-abf1-a1e6c55949b3"/>
 
 ## 프로젝트 소개
 
