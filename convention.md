@@ -76,7 +76,7 @@ TailwindCSS → 작성 순서 및 단위
   5. 동작 및 애니메이션
     `cursor`, `transition`, `transform`, `animation`, `opacity`, `visibility`, `pointer-events`, etc.
         
-- 단위 : (필요 시) `rem` 사용
+- 커스텀 단위 : `*-[px]` 사용
 
 ### Responsive UI - Breakpoint
 - Mobile : (min) 320px(`sm`)
