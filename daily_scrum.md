@@ -243,11 +243,76 @@
 <details>
   <summary>10/15 Wed Day11</summary>
   
+  1. **Convention**
+     - 커스텀 단위는 `*-[px]` 사용하는 것으로 통일
+     - `.prettierrc` 수정 (arrowParens: avoid)
+     - 작업 브랜치 네이밍 : `kebab-case` 사용
+     - PR 생성 전 확인사항
+         - 스타일링 적용 순서,
+         - 네이밍 패턴(파일, 폴더 및 함수들),
+         - 모듈 내보내기 방식
+     - wiki 및 README 문서 GH 웹에서 편집 X
+  2. **작업 진행 상황**
+     - **이성은**
+       - 완료 : 로그인/회원가입/프로필 페이지
+       - 진행 중 : 달력 커스텀
+     - **정윤서**
+       - 진행 중 : 경로 그리기 지도 + 경로 지도 표시
+     - **허시온**
+       - 완료 : 러닝 기록 페이지 (추가, 수정, 삭제)
+       - 진행 중 : 러닝 기록 스타일 순서 변경 및 Spotify 값 불러오기
 </details>
 
 <details>
   <summary>10/16 Thu Day12</summary>
   
+  1. **Metadata**
+     - RootLayout
+      ```tsx
+      export const metadata: Metadata = {
+        title: {
+            template: '%s | Running11',
+            default: 'Running11 - 러닝 기록 관리 서비스',
+        },
+        description: '러닝 기록을 추가하고 관리할 수 있는 러닝 전용 페이지입니다.',
+        keywords: ['러닝', '기록', '러닝 코스', '운동', 'Running Record'],
+        openGraph: {
+          title: 'Running11 - 러닝 기록 관리 서비스',
+          description: '코스를 추가하고 러닝 기록을 관리하세요.',
+          url: 'https://running11.vercel.app/',
+          locale: 'ko_KR',
+          type: 'website',
+          images: [
+            {
+              url: '/',
+              width: ,
+              height: ,
+              alt: '러닝 일레븐 사이트 로고'
+            }
+          ]
+        },
+      }
+      ```
+     - 개별 작업 페이지에 제목 및 설명 추가
+      ```tsx
+      // pages custom
+      export const metadata: Metadata = {
+        title: '마이페이지',
+        description: '사용자의 프로필을 관리하고 ... 페이지입니다.'
+      }
+      ```
+  2. **작업 진행 상황**
+     - - **이성은**
+       - 완료 : 달력 기본 커스텀
+       - 완료 : Supabase 데이터 패칭
+       - 진행 중 : 달력 커스텀
+     - **정윤서**
+       - 완료 : 경로 그리기 지도 + 경로 지도 표시
+       - 진행 중 : 코스 데이터 CRUD
+     - **허시온**
+       - 완료 : Spotify 토큰 받아오기
+       - 완료 : 검색 기능 → 검색 시, 음악 가져오기
+       - 진행 중 : 러닝 곡 카드 컴포넌트 및 페이지
 </details>
 
 <details>
