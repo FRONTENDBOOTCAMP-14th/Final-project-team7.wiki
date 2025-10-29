@@ -11,24 +11,33 @@
 ├── 📁 node_modules
 ├── 📁 public
 │   ├── 📁 dev_profiles
+│   ├── 📁 feature_icons
+│   ├── favicon.ico
+│   ├── logo.png
+│   ├── preview.png
 │   └── icon.svg
 ├── 📁 src
 │   ├─ 📁 app
 │   │   ├─ 📁 (routes)
+│   │   ├─ 📁 api/spotify-token
+│   │   ├─ client-layout.tsx
 │   │   ├─ layout.tsx
 │   │   └─ page.tsx
 │   ├─ 📁 styles
 │   │   ├─ 📁 common
 │   │   │  ├─ _a11y.css
 │   │   │  ├─ _animation.css
-│   │   │  └─ _base.css
+│   │   │  ├─ _base.css
+│   │   │  ├─ calendar.css
+│   │   │  └─ theme.css
 │   │   └─ main.css
 │   ├─ 📁 components
+│   ├─ 📁 constants
 │   ├─ 📁 features
 │   ├─ 📁 hooks
 │   ├─ 📁 lib
 │   ├─ 📁 types
-│   └─ 📁 constants
+│   └─ 📁 utils
 ├── .env.local
 ├── .env.example
 ├── .editorconfig
